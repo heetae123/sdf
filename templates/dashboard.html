@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% block title %}대시보드{% endblock %}
+{% block content %}
+<div class="lock-icon">✅</div>
+<h2>로그인 성공!</h2>
+<p style="text-align:center; color:#555; margin-bottom:24px;">
+  환영합니다, <strong>{{ username }}</strong>님!<br>
+  <span style="font-size:0.85rem; color:#888;">{{ email }}</span>
+</p>
+<div class="link-row">
+  <a href="/login">로그아웃</a>
+</div>
+{% endblock %}
